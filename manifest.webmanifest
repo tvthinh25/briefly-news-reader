@@ -1,0 +1,17 @@
+{
+  "name": "Briefly \u2014 Bilingual News Reader",
+  "short_name": "Briefly",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101b2d",
+  "description": "Bilingual technology and data center news reader",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
